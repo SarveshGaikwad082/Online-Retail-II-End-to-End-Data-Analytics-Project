@@ -1,4 +1,6 @@
-# 🛒 Online Retail II — End-to-End Data Analytics Project
+# 🛒 UK-E-Commerce-Revenue-Customer-Analytics
+Public
+
 
 > **Core Business Question:** *Why is revenue growth flat despite a large customer base?*
 
